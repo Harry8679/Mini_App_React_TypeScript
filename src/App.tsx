@@ -1,11 +1,7 @@
-import './App.css'
-
-function App() {
+export default function App() {
   return (
-    <h1 className="text-3xl font-bold underline">
-      Hello world!
-    </h1>
+    <div className="h-screen bg-red-500 flex items-center justify-center text-white text-3xl">
+      Tailwind Test
+    </div>
   )
 }
-
-export default App
